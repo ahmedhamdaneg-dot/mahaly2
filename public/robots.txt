@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /owner
+Disallow: /owner-panel
+Disallow: /owner-console
+Disallow: /owner-initial-setup
