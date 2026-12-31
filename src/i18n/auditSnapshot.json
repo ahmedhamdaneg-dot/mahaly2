@@ -1,0 +1,1488 @@
+{
+  "generatedAt": "2026-12-30T08:44:22.916Z",
+  "b1Summary": {
+    "screens": 10,
+    "tCalls": 434,
+    "hardcodedCount": 0,
+    "coveragePct": 100
+  },
+  "b3Summary": {
+    "screens": 20,
+    "tCalls": 1904,
+    "hardcodedCount": 0,
+    "coveragePct": 100
+  },
+  "b4Summary": {
+    "screens": 23,
+    "tCalls": 923,
+    "hardcodedCount": 0,
+    "coveragePct": 100
+  },
+  "inScopeSummary": {
+    "screens": 53,
+    "tCalls": 3261,
+    "hardcodedCount": 0,
+    "coveragePct": 100
+  },
+  "overallSummary": {
+    "screens": 115,
+    "tCalls": 3288,
+    "hardcodedCount": 4316,
+    "coveragePct": 43
+  },
+  "entries": [
+    {
+      "file": "src/components/AppHeader.tsx",
+      "screen": "AppHeader",
+      "scope": "B1",
+      "inScope": true,
+      "tCalls": 53,
+      "hardcodedCount": 0,
+      "coveragePct": 100,
+      "samples": []
+    },
+    {
+      "file": "src/components/AppearancePanel.tsx",
+      "screen": "AppearancePanel",
+      "scope": "B1",
+      "inScope": true,
+      "tCalls": 36,
+      "hardcodedCount": 0,
+      "coveragePct": 100,
+      "samples": []
+    },
+    {
+      "file": "src/components/ConfirmModal.tsx",
+      "screen": "ConfirmModal",
+      "scope": "B1",
+      "inScope": true,
+      "tCalls": 3,
+      "hardcodedCount": 0,
+      "coveragePct": 100,
+      "samples": []
+    },
+    {
+      "file": "src/components/ErrorBoundary.tsx",
+      "screen": "ErrorBoundary",
+      "scope": "B1",
+      "inScope": true,
+      "tCalls": 14,
+      "hardcodedCount": 0,
+      "coveragePct": 100,
+      "samples": []
+    },
+    {
+      "file": "src/components/HomeLauncherView.tsx",
+      "screen": "HomeLauncherView",
+      "scope": "B1",
+      "inScope": true,
+      "tCalls": 35,
+      "hardcodedCount": 0,
+      "coveragePct": 100,
+      "samples": []
+    },
+    {
+      "file": "src/components/HomeSkeleton.tsx",
+      "screen": "HomeSkeleton",
+      "scope": "B1",
+      "inScope": true,
+      "tCalls": 0,
+      "hardcodedCount": 0,
+      "coveragePct": 100,
+      "samples": []
+    },
+    {
+      "file": "src/components/LoginScreen.tsx",
+      "screen": "LoginScreen",
+      "scope": "B1",
+      "inScope": true,
+      "tCalls": 85,
+      "hardcodedCount": 0,
+      "coveragePct": 100,
+      "samples": []
+    },
+    {
+      "file": "src/components/PageBackBar.tsx",
+      "screen": "PageBackBar",
+      "scope": "B1",
+      "inScope": true,
+      "tCalls": 5,
+      "hardcodedCount": 0,
+      "coveragePct": 100,
+      "samples": []
+    },
+    {
+      "file": "src/components/SettingsView.tsx",
+      "screen": "SettingsView",
+      "scope": "B1",
+      "inScope": true,
+      "tCalls": 198,
+      "hardcodedCount": 0,
+      "coveragePct": 100,
+      "samples": []
+    },
+    {
+      "file": "src/components/UnifiedBluePortalLayout.tsx",
+      "screen": "UnifiedBluePortalLayout",
+      "scope": "B1",
+      "inScope": true,
+      "tCalls": 5,
+      "hardcodedCount": 0,
+      "coveragePct": 100,
+      "samples": []
+    },
+    {
+      "file": "src/components/ChequesInstallmentsView.tsx",
+      "screen": "ChequesInstallmentsView",
+      "scope": "B3",
+      "inScope": true,
+      "tCalls": 149,
+      "hardcodedCount": 0,
+      "coveragePct": 100,
+      "samples": []
+    },
+    {
+      "file": "src/components/DailyMovementsView.tsx",
+      "screen": "DailyMovementsView",
+      "scope": "B3",
+      "inScope": true,
+      "tCalls": 57,
+      "hardcodedCount": 0,
+      "coveragePct": 100,
+      "samples": []
+    },
+    {
+      "file": "src/components/DisbursementsView.tsx",
+      "screen": "DisbursementsView",
+      "scope": "B3",
+      "inScope": true,
+      "tCalls": 192,
+      "hardcodedCount": 0,
+      "coveragePct": 100,
+      "samples": []
+    },
+    {
+      "file": "src/components/InvoicesView.tsx",
+      "screen": "InvoicesView",
+      "scope": "B3",
+      "inScope": true,
+      "tCalls": 95,
+      "hardcodedCount": 0,
+      "coveragePct": 100,
+      "samples": []
+    },
+    {
+      "file": "src/components/PartnerMonthlyReportView.tsx",
+      "screen": "PartnerMonthlyReportView",
+      "scope": "B3",
+      "inScope": true,
+      "tCalls": 61,
+      "hardcodedCount": 0,
+      "coveragePct": 100,
+      "samples": []
+    },
+    {
+      "file": "src/components/PartnerWithdrawalsView.tsx",
+      "screen": "PartnerWithdrawalsView",
+      "scope": "B3",
+      "inScope": true,
+      "tCalls": 75,
+      "hardcodedCount": 0,
+      "coveragePct": 100,
+      "samples": []
+    },
+    {
+      "file": "src/components/PartnersView.tsx",
+      "screen": "PartnersView",
+      "scope": "B3",
+      "inScope": true,
+      "tCalls": 182,
+      "hardcodedCount": 0,
+      "coveragePct": 100,
+      "samples": []
+    },
+    {
+      "file": "src/components/ProfitLossView.tsx",
+      "screen": "ProfitLossView",
+      "scope": "B3",
+      "inScope": true,
+      "tCalls": 71,
+      "hardcodedCount": 0,
+      "coveragePct": 100,
+      "samples": []
+    },
+    {
+      "file": "src/components/PurchaseOrdersView.tsx",
+      "screen": "PurchaseOrdersView",
+      "scope": "B3",
+      "inScope": true,
+      "tCalls": 91,
+      "hardcodedCount": 0,
+      "coveragePct": 100,
+      "samples": []
+    },
+    {
+      "file": "src/components/PurchaseReturnsView.tsx",
+      "screen": "PurchaseReturnsView",
+      "scope": "B3",
+      "inScope": true,
+      "tCalls": 79,
+      "hardcodedCount": 0,
+      "coveragePct": 100,
+      "samples": []
+    },
+    {
+      "file": "src/components/PurchasesView.tsx",
+      "screen": "PurchasesView",
+      "scope": "B3",
+      "inScope": true,
+      "tCalls": 136,
+      "hardcodedCount": 0,
+      "coveragePct": 100,
+      "samples": []
+    },
+    {
+      "file": "src/components/ReceiptsView.tsx",
+      "screen": "ReceiptsView",
+      "scope": "B3",
+      "inScope": true,
+      "tCalls": 116,
+      "hardcodedCount": 0,
+      "coveragePct": 100,
+      "samples": []
+    },
+    {
+      "file": "src/components/ReportsView.tsx",
+      "screen": "ReportsView",
+      "scope": "B3",
+      "inScope": true,
+      "tCalls": 176,
+      "hardcodedCount": 0,
+      "coveragePct": 100,
+      "samples": []
+    },
+    {
+      "file": "src/components/SalesAnalyticsView.tsx",
+      "screen": "SalesAnalyticsView",
+      "scope": "B3",
+      "inScope": true,
+      "tCalls": 65,
+      "hardcodedCount": 0,
+      "coveragePct": 100,
+      "samples": []
+    },
+    {
+      "file": "src/components/TaxesView.tsx",
+      "screen": "TaxesView",
+      "scope": "B3",
+      "inScope": true,
+      "tCalls": 69,
+      "hardcodedCount": 0,
+      "coveragePct": 100,
+      "samples": []
+    },
+    {
+      "file": "src/components/TreasuryView.tsx",
+      "screen": "TreasuryView",
+      "scope": "B3",
+      "inScope": true,
+      "tCalls": 79,
+      "hardcodedCount": 0,
+      "coveragePct": 100,
+      "samples": []
+    },
+    {
+      "file": "src/components/partners/OwnerReportView.tsx",
+      "screen": "OwnerReportView",
+      "scope": "B3",
+      "inScope": true,
+      "tCalls": 57,
+      "hardcodedCount": 0,
+      "coveragePct": 100,
+      "samples": []
+    },
+    {
+      "file": "src/components/partners/PartnerContractView.tsx",
+      "screen": "PartnerContractView",
+      "scope": "B3",
+      "inScope": true,
+      "tCalls": 44,
+      "hardcodedCount": 0,
+      "coveragePct": 100,
+      "samples": []
+    },
+    {
+      "file": "src/components/partners/PartnerStatementView.tsx",
+      "screen": "PartnerStatementView",
+      "scope": "B3",
+      "inScope": true,
+      "tCalls": 67,
+      "hardcodedCount": 0,
+      "coveragePct": 100,
+      "samples": []
+    },
+    {
+      "file": "src/components/partners/WhatIfSimulatorTab.tsx",
+      "screen": "WhatIfSimulatorTab",
+      "scope": "B3",
+      "inScope": true,
+      "tCalls": 43,
+      "hardcodedCount": 0,
+      "coveragePct": 100,
+      "samples": []
+    },
+    {
+      "file": "src/components/AppRouter.tsx",
+      "screen": "AppRouter",
+      "scope": "B4",
+      "inScope": true,
+      "tCalls": 4,
+      "hardcodedCount": 0,
+      "coveragePct": 100,
+      "samples": []
+    },
+    {
+      "file": "src/components/AuditLogView.tsx",
+      "screen": "AuditLogView",
+      "scope": "B4",
+      "inScope": true,
+      "tCalls": 22,
+      "hardcodedCount": 0,
+      "coveragePct": 100,
+      "samples": []
+    },
+    {
+      "file": "src/components/BarcodeLabelsModal.tsx",
+      "screen": "BarcodeLabelsModal",
+      "scope": "B4",
+      "inScope": true,
+      "tCalls": 12,
+      "hardcodedCount": 0,
+      "coveragePct": 100,
+      "samples": []
+    },
+    {
+      "file": "src/components/BarcodeScannerModal.tsx",
+      "screen": "BarcodeScannerModal",
+      "scope": "B4",
+      "inScope": true,
+      "tCalls": 10,
+      "hardcodedCount": 0,
+      "coveragePct": 100,
+      "samples": []
+    },
+    {
+      "file": "src/components/CustomerProjectsView.tsx",
+      "screen": "CustomerProjectsView",
+      "scope": "B4",
+      "inScope": true,
+      "tCalls": 119,
+      "hardcodedCount": 0,
+      "coveragePct": 100,
+      "samples": []
+    },
+    {
+      "file": "src/components/DataIntegrityView.tsx",
+      "screen": "DataIntegrityView",
+      "scope": "B4",
+      "inScope": true,
+      "tCalls": 64,
+      "hardcodedCount": 0,
+      "coveragePct": 100,
+      "samples": []
+    },
+    {
+      "file": "src/components/DeliveriesView.tsx",
+      "screen": "DeliveriesView",
+      "scope": "B4",
+      "inScope": true,
+      "tCalls": 83,
+      "hardcodedCount": 0,
+      "coveragePct": 100,
+      "samples": []
+    },
+    {
+      "file": "src/components/ForcedPasswordChangeModal.tsx",
+      "screen": "ForcedPasswordChangeModal",
+      "scope": "B4",
+      "inScope": true,
+      "tCalls": 17,
+      "hardcodedCount": 0,
+      "coveragePct": 100,
+      "samples": []
+    },
+    {
+      "file": "src/components/LegalConsentModal.tsx",
+      "screen": "LegalConsentModal",
+      "scope": "B4",
+      "inScope": true,
+      "tCalls": 14,
+      "hardcodedCount": 0,
+      "coveragePct": 100,
+      "samples": []
+    },
+    {
+      "file": "src/components/NotFoundPage.tsx",
+      "screen": "NotFoundPage",
+      "scope": "B4",
+      "inScope": true,
+      "tCalls": 3,
+      "hardcodedCount": 0,
+      "coveragePct": 100,
+      "samples": []
+    },
+    {
+      "file": "src/components/OnboardingTourModal.tsx",
+      "screen": "OnboardingTourModal",
+      "scope": "B4",
+      "inScope": true,
+      "tCalls": 44,
+      "hardcodedCount": 0,
+      "coveragePct": 100,
+      "samples": []
+    },
+    {
+      "file": "src/components/OpeningBalancesWizardModal.tsx",
+      "screen": "OpeningBalancesWizardModal",
+      "scope": "B4",
+      "inScope": true,
+      "tCalls": 11,
+      "hardcodedCount": 0,
+      "coveragePct": 100,
+      "samples": []
+    },
+    {
+      "file": "src/components/OwnerNewRequestToast.tsx",
+      "screen": "OwnerNewRequestToast",
+      "scope": "B4",
+      "inScope": true,
+      "tCalls": 7,
+      "hardcodedCount": 0,
+      "coveragePct": 100,
+      "samples": []
+    },
+    {
+      "file": "src/components/PWAInstallButton.tsx",
+      "screen": "PWAInstallButton",
+      "scope": "B4",
+      "inScope": true,
+      "tCalls": 19,
+      "hardcodedCount": 0,
+      "coveragePct": 100,
+      "samples": []
+    },
+    {
+      "file": "src/components/PublicLegalPage.tsx",
+      "screen": "PublicLegalPage",
+      "scope": "B4",
+      "inScope": true,
+      "tCalls": 9,
+      "hardcodedCount": 0,
+      "coveragePct": 100,
+      "samples": []
+    },
+    {
+      "file": "src/components/SessionLockModal.tsx",
+      "screen": "SessionLockModal",
+      "scope": "B4",
+      "inScope": true,
+      "tCalls": 16,
+      "hardcodedCount": 0,
+      "coveragePct": 100,
+      "samples": []
+    },
+    {
+      "file": "src/components/StoreLogo.tsx",
+      "screen": "StoreLogo",
+      "scope": "B4",
+      "inScope": true,
+      "tCalls": 1,
+      "hardcodedCount": 0,
+      "coveragePct": 100,
+      "samples": []
+    },
+    {
+      "file": "src/components/UserGuideView.tsx",
+      "screen": "UserGuideView",
+      "scope": "B4",
+      "inScope": true,
+      "tCalls": 126,
+      "hardcodedCount": 0,
+      "coveragePct": 100,
+      "samples": []
+    },
+    {
+      "file": "src/components/UsersRolesView.tsx",
+      "screen": "UsersRolesView",
+      "scope": "B4",
+      "inScope": true,
+      "tCalls": 153,
+      "hardcodedCount": 0,
+      "coveragePct": 100,
+      "samples": []
+    },
+    {
+      "file": "src/components/WarrantiesView.tsx",
+      "screen": "WarrantiesView",
+      "scope": "B4",
+      "inScope": true,
+      "tCalls": 104,
+      "hardcodedCount": 0,
+      "coveragePct": 100,
+      "samples": []
+    },
+    {
+      "file": "src/components/WhatsAppSendModal.tsx",
+      "screen": "WhatsAppSendModal",
+      "scope": "B4",
+      "inScope": true,
+      "tCalls": 10,
+      "hardcodedCount": 0,
+      "coveragePct": 100,
+      "samples": []
+    },
+    {
+      "file": "src/components/WhatsNewView.tsx",
+      "screen": "WhatsNewView",
+      "scope": "B4",
+      "inScope": true,
+      "tCalls": 74,
+      "hardcodedCount": 0,
+      "coveragePct": 100,
+      "samples": []
+    },
+    {
+      "file": "src/components/layout/AdaptiveLayout.tsx",
+      "screen": "AdaptiveLayout",
+      "scope": "B4",
+      "inScope": true,
+      "tCalls": 1,
+      "hardcodedCount": 0,
+      "coveragePct": 100,
+      "samples": []
+    },
+    {
+      "file": "src/components/OwnerPanelView.tsx",
+      "screen": "OwnerPanelView",
+      "scope": "later",
+      "inScope": false,
+      "tCalls": 2,
+      "hardcodedCount": 344,
+      "coveragePct": 1,
+      "samples": [
+        "الأزرق الكلاسيكي",
+        "الأخضر الزمردي",
+        "النيلي الملكي",
+        "التركوازي"
+      ]
+    },
+    {
+      "file": "src/components/OwnerOrdersTab.tsx",
+      "screen": "OwnerOrdersTab",
+      "scope": "later",
+      "inScope": false,
+      "tCalls": 0,
+      "hardcodedCount": 211,
+      "coveragePct": 0,
+      "samples": [
+        "فترة تجربة",
+        "مشترك نشط",
+        "موقوف",
+        "تجريبي"
+      ]
+    },
+    {
+      "file": "src/components/AdaptiveHubView.tsx",
+      "screen": "AdaptiveHubView",
+      "scope": "later",
+      "inScope": false,
+      "tCalls": 0,
+      "hardcodedCount": 177,
+      "coveragePct": 0,
+      "samples": [
+        "(null);\n\n  \n  const [varProductName, setVa",
+        "تم التحويل إلى نشاط \"${target.shortName}\" ",
+        "يرجى إدخال اسم الصنف ورقم التشغيلة وتاريخ ",
+        "تمت إضافة التشغيلة الجديدة بنجاح."
+      ]
+    },
+    {
+      "file": "src/components/OwnerUnifiedClientsTab.tsx",
+      "screen": "OwnerUnifiedClientsTab",
+      "scope": "later",
+      "inScope": false,
+      "tCalls": 0,
+      "hardcodedCount": 169,
+      "coveragePct": 0,
+      "samples": [
+        "تجريبي",
+        "شهري",
+        "سنوي",
+        "دائم"
+      ]
+    },
+    {
+      "file": "src/components/OwnerClientAdvancedTabs.tsx",
+      "screen": "OwnerClientAdvancedTabs",
+      "scope": "later",
+      "inScope": false,
+      "tCalls": 0,
+      "hardcodedCount": 151,
+      "coveragePct": 0,
+      "samples": [
+        "الباركود",
+        "الوحدة",
+        "الكمية",
+        "السعر"
+      ]
+    },
+    {
+      "file": "src/components/OwnerClientDetailsDrawer.tsx",
+      "screen": "OwnerClientDetailsDrawer",
+      "scope": "later",
+      "inScope": false,
+      "tCalls": 0,
+      "hardcodedCount": 151,
+      "coveragePct": 0,
+      "samples": [
+        "مدير العميل",
+        "محاسب",
+        "كاشير",
+        "أمين مخزن"
+      ]
+    },
+    {
+      "file": "src/components/OwnerReportsTab.tsx",
+      "screen": "OwnerReportsTab",
+      "scope": "later",
+      "inScope": false,
+      "tCalls": 0,
+      "hardcodedCount": 147,
+      "coveragePct": 0,
+      "samples": [
+        ";\n}\n\ntype ReportsSubTab = 'report' | 'arch",
+        "شهري",
+        "أسبوعي",
+        "يومي"
+      ]
+    },
+    {
+      "file": "src/config/navigationConfig.ts",
+      "screen": "navigationConfig",
+      "scope": "later",
+      "inScope": false,
+      "tCalls": 0,
+      "hardcodedCount": 142,
+      "coveragePct": 0,
+      "samples": [
+        "مدير عام",
+        "محاسب",
+        "كاشير",
+        "أمين مخزن"
+      ]
+    },
+    {
+      "file": "src/components/OwnerClientProfileModal.tsx",
+      "screen": "OwnerClientProfileModal",
+      "scope": "later",
+      "inScope": false,
+      "tCalls": 0,
+      "hardcodedCount": 137,
+      "coveragePct": 0,
+      "samples": [
+        "نظرة عامة",
+        "تخصيص العميل",
+        "هوية المحل",
+        "مفتش الصلاحيات"
+      ]
+    },
+    {
+      "file": "src/components/PublicMarketingView.tsx",
+      "screen": "PublicMarketingView",
+      "scope": "later",
+      "inScope": false,
+      "tCalls": 0,
+      "hardcodedCount": 125,
+      "coveragePct": 0,
+      "samples": [
+        "المخزون والجرد",
+        "أرصدة لحظية بوحدات متعددة، تنبيهات النواقص",
+        "نقطة البيع (POS)",
+        "بيع سريع بالباركود، أسعار قطاعي وجملة ومقا"
+      ]
+    },
+    {
+      "file": "src/components/OwnerClientCustomizationPanel.tsx",
+      "screen": "OwnerClientCustomizationPanel",
+      "scope": "later",
+      "inScope": false,
+      "tCalls": 0,
+      "hardcodedCount": 116,
+      "coveragePct": 0,
+      "samples": [
+        "الشاشات والبلاطات",
+        "هوية المحل",
+        "مفتش الصلاحيات",
+        "الحقول والنماذج"
+      ]
+    },
+    {
+      "file": "src/components/InventoryView.tsx",
+      "screen": "InventoryView",
+      "scope": "later",
+      "inScope": false,
+      "tCalls": 0,
+      "hardcodedCount": 113,
+      "coveragePct": 0,
+      "samples": [
+        "ماسورة / سباكة",
+        "خلاط مياه",
+        "محبس مياه",
+        "لفة سلك كهرباء"
+      ]
+    },
+    {
+      "file": "src/components/OwnerActivitiesTab.tsx",
+      "screen": "OwnerActivitiesTab",
+      "scope": "later",
+      "inScope": false,
+      "tCalls": 0,
+      "hardcodedCount": 104,
+      "coveragePct": 0,
+      "samples": [
+        "مفرد الصنف",
+        "جمع الأصناف",
+        "مفرد القسم",
+        "جمع الأقسام"
+      ]
+    },
+    {
+      "file": "src/components/JournalTrialBalanceView.tsx",
+      "screen": "JournalTrialBalanceView",
+      "scope": "later",
+      "inScope": false,
+      "tCalls": 0,
+      "hardcodedCount": 100,
+      "coveragePct": 0,
+      "samples": [
+        "كود الحساب",
+        "الكود الخارجي للمحاسب",
+        "اسم الحساب",
+        "حركة مدينة"
+      ]
+    },
+    {
+      "file": "src/components/OwnerClient360View.tsx",
+      "screen": "OwnerClient360View",
+      "scope": "later",
+      "inScope": false,
+      "tCalls": 0,
+      "hardcodedCount": 95,
+      "coveragePct": 0,
+      "samples": [
+        "نظرة عامة",
+        "الاشتراك والمدة",
+        "المالية والمستحقات",
+        "المستخدمون"
+      ]
+    },
+    {
+      "file": "src/components/OwnerSiteCmsTab.tsx",
+      "screen": "OwnerSiteCmsTab",
+      "scope": "later",
+      "inScope": false,
+      "tCalls": 0,
+      "hardcodedCount": 95,
+      "coveragePct": 0,
+      "samples": [
+        "القسم الرئيسي (الهيرو)",
+        "المشكلة والحل (3 مشاكل)",
+        "المميزات (10 بطاقات)",
+        "مناسب لمن؟ (الأنشطة)"
+      ]
+    },
+    {
+      "file": "src/components/Client360BillingTab.tsx",
+      "screen": "Client360BillingTab",
+      "scope": "later",
+      "inScope": false,
+      "tCalls": 0,
+      "hardcodedCount": 86,
+      "coveragePct": 0,
+      "samples": [
+        "resolve(String(reader.result || ''));\n    ",
+        "تحديث شروط التسعير والمستحقات",
+        "سعر الباقة: ${price} ${record.billing.curr",
+        "تعديل سعر الباقة/الخصم/سياسة التأخير للعمي"
+      ]
+    },
+    {
+      "file": "src/components/CustomersView.tsx",
+      "screen": "CustomersView",
+      "scope": "later",
+      "inScope": false,
+      "tCalls": 0,
+      "hardcodedCount": 86,
+      "coveragePct": 0,
+      "samples": [
+        "يرجى إدخال الاسم الكامل",
+        "يرجى إدخال ${getFieldLabel(formId, 'phone'",
+        "يرجى إدخال مبلغ صحيح أكبر من صفر",
+        "سداد دفعة للمورد"
+      ]
+    },
+    {
+      "file": "src/components/DeepProfitabilityView.tsx",
+      "screen": "DeepProfitabilityView",
+      "scope": "later",
+      "inScope": false,
+      "tCalls": 0,
+      "hardcodedCount": 82,
+      "coveragePct": 0,
+      "samples": [
+        "ممتاز",
+        "مقاول",
+        "قطاعي",
+        "صافي المبيعات"
+      ]
+    },
+    {
+      "file": "src/components/WarehousesView.tsx",
+      "screen": "WarehousesView",
+      "scope": "later",
+      "inScope": false,
+      "tCalls": 0,
+      "hardcodedCount": 78,
+      "coveragePct": 0,
+      "samples": [
+        "مخزن رئيسي",
+        "معرض / صالة بيع",
+        "مخزن فرعي",
+        "يرجى اختيار الصنف"
+      ]
+    },
+    {
+      "file": "src/components/QuotationsView.tsx",
+      "screen": "QuotationsView",
+      "scope": "later",
+      "inScope": false,
+      "tCalls": 0,
+      "hardcodedCount": 75,
+      "coveragePct": 0,
+      "samples": [
+        "جديد",
+        "مقبول",
+        "مرفوض",
+        "منتهي الصلاحية"
+      ]
+    },
+    {
+      "file": "src/components/InvoiceDesignerView.tsx",
+      "screen": "InvoiceDesignerView",
+      "scope": "later",
+      "inScope": false,
+      "tCalls": 5,
+      "hardcodedCount": 72,
+      "coveragePct": 6,
+      "samples": [
+        "Cairo (كايرو)",
+        "Tajawal (تجوال)",
+        "Amiri (أميري)",
+        "Almarai (المراعي)"
+      ]
+    },
+    {
+      "file": "src/components/OwnerClientCredentialsModal.tsx",
+      "screen": "OwnerClientCredentialsModal",
+      "scope": "later",
+      "inScope": false,
+      "tCalls": 0,
+      "hardcodedCount": 70,
+      "coveragePct": 0,
+      "samples": [
+        "اسم المستخدم غير صالح.",
+        "تغيير اسم المستخدم",
+        "سيتم تغيير اسم المستخدم للحساب (${selected",
+        "تغيير اسم المستخدم للحساب (${selected.id})"
+      ]
+    },
+    {
+      "file": "src/components/SalesReturnsView.tsx",
+      "screen": "SalesReturnsView",
+      "scope": "later",
+      "inScope": false,
+      "tCalls": 0,
+      "hardcodedCount": 68,
+      "coveragePct": 0,
+      "samples": [
+        "يرجى تحديد كمية مرتجعة لصنف واحد على الأقل",
+        "عميل نقدي",
+        "لا يمكن الخصم من المديونية لعميل نقدي بدون",
+        "مرتجع مبيعات عميل"
+      ]
+    },
+    {
+      "file": "src/components/StocktakeView.tsx",
+      "screen": "StocktakeView",
+      "scope": "later",
+      "inScope": false,
+      "tCalls": 0,
+      "hardcodedCount": 65,
+      "coveragePct": 0,
+      "samples": [
+        "لم يتم العثور على صنف بالباركود: ${rawCode",
+        "تم عدّ \"${matched.name}\" ← الكمية الممسوحة",
+        "يرجى اختيار المخزن أولاً",
+        "جرد فعلي للمخزن"
+      ]
+    },
+    {
+      "file": "src/components/PosView.tsx",
+      "screen": "PosView",
+      "scope": "later",
+      "inScope": false,
+      "tCalls": 0,
+      "hardcodedCount": 61,
+      "coveragePct": 0,
+      "samples": [
+        "لديك فاتورة مفتوحة في نقطة البيع لم يتم إت",
+        "هذا الصنف نفذت كميته من المخزن",
+        "الحد الأقصى المتوفر في المخزن هو ${product",
+        "الرصيد (${prod.stock} ${prod.unit}) غير كا"
+      ]
+    },
+    {
+      "file": "src/components/EmployeePanels.tsx",
+      "screen": "EmployeePanels",
+      "scope": "later",
+      "inScope": false,
+      "tCalls": 0,
+      "hardcodedCount": 60,
+      "coveragePct": 0,
+      "samples": [
+        "مدير",
+        "محاسب",
+        "كاشير",
+        "أمين مخزن"
+      ]
+    },
+    {
+      "file": "src/components/OwnerDashboardView.tsx",
+      "screen": "OwnerDashboardView",
+      "scope": "later",
+      "inScope": false,
+      "tCalls": 0,
+      "hardcodedCount": 56,
+      "coveragePct": 0,
+      "samples": [
+        "لا توجد بيانات للعرض",
+        "عميل",
+        "تم تحديث مؤشرات لوحة التحكم بنجاح.",
+        "ج.م"
+      ]
+    },
+    {
+      "file": "src/components/OnlineOrdersView.tsx",
+      "screen": "OnlineOrdersView",
+      "scope": "later",
+      "inScope": false,
+      "tCalls": 0,
+      "hardcodedCount": 55,
+      "coveragePct": 0,
+      "samples": [
+        "سائق التوصيل السريع",
+        "تم نسخ رابط الكتالوج العام للعملاء.",
+        "تعذر نسخ الرابط تلقائياً.",
+        "تم تحديث بيانات الكتالوج العام على السحابة"
+      ]
+    },
+    {
+      "file": "src/components/StockAdjustmentsView.tsx",
+      "screen": "StockAdjustmentsView",
+      "scope": "later",
+      "inScope": false,
+      "tCalls": 0,
+      "hardcodedCount": 55,
+      "coveragePct": 0,
+      "samples": [
+        "([]);\n  const [reason, setReason] = useSta",
+        "يرجى اختيار الصنف أولاً",
+        "الكمية المعدلة مطابقة للرصيد الدفتري بالفع",
+        "يرجى كتابة قيد وسبب التسوية الجردية"
+      ]
+    },
+    {
+      "file": "src/components/PriceListsView.tsx",
+      "screen": "PriceListsView",
+      "scope": "later",
+      "inScope": false,
+      "tCalls": 0,
+      "hardcodedCount": 54,
+      "coveragePct": 0,
+      "samples": [
+        "لا توجد أصناف مطابقة لنطاق التحديث",
+        "يرجى إدخال نسبة أو قيمة تعديل غير صفرية",
+        "يرجى اختيار العميل والصنف",
+        "يرجى إدخال السعر الخاص أكبر من صفر"
+      ]
+    },
+    {
+      "file": "src/components/ExecutiveDashboardView.tsx",
+      "screen": "ExecutiveDashboardView",
+      "scope": "later",
+      "inScope": false,
+      "tCalls": 0,
+      "hardcodedCount": 53,
+      "coveragePct": 0,
+      "samples": [
+        "مكسب اليوم والشهر والمبيعات",
+        "السيولة المتاحة بالخزينة",
+        "ما لي وما عليّ (الذمم)",
+        "سعر السهم وصافي قيمة المحل"
+      ]
+    },
+    {
+      "file": "src/components/InvoicePrintModal.tsx",
+      "screen": "InvoicePrintModal",
+      "scope": "later",
+      "inScope": false,
+      "tCalls": 5,
+      "hardcodedCount": 51,
+      "coveragePct": 9,
+      "samples": [
+        "المخزن الشامل",
+        "الافتراضي",
+        "تم تنزيل ملف الطباعة الحرارية ESC/POS (${t",
+        "المتصفح الحالي لا يدعم USB المباشر — تم تن"
+      ]
+    },
+    {
+      "file": "src/components/PublicCatalogView.tsx",
+      "screen": "PublicCatalogView",
+      "scope": "later",
+      "inScope": false,
+      "tCalls": 0,
+      "hardcodedCount": 51,
+      "coveragePct": 0,
+      "samples": [
+        "ج.م",
+        "تعذر إرسال الطلب، يرجى المحاولة مرة أخرى.",
+        "دخول الموظفين",
+        "المخزن الشامل"
+      ]
+    },
+    {
+      "file": "src/components/CashierShiftsView.tsx",
+      "screen": "CashierShiftsView",
+      "scope": "later",
+      "inScope": false,
+      "tCalls": 0,
+      "hardcodedCount": 49,
+      "coveragePct": 0,
+      "samples": [
+        "يرجى إدخال المبلغ الفعلي المعدود بشكل صحيح",
+        "ورديات الكاشير وتسليم الدرج",
+        "فتح الوردية برصيد بداية، تتبع مبيعات الكاش",
+        "نشطة الآن"
+      ]
+    },
+    {
+      "file": "src/components/DebtAgingView.tsx",
+      "screen": "DebtAgingView",
+      "scope": "later",
+      "inScope": false,
+      "tCalls": 0,
+      "hardcodedCount": 46,
+      "coveragePct": 0,
+      "samples": [
+        "إجمالي المديونية",
+        "0 - 30 يوم",
+        "31 - 60 يوم",
+        "61 - 90 يوم"
+      ]
+    },
+    {
+      "file": "src/components/OwnerSubscriptionDurationModal.tsx",
+      "screen": "OwnerSubscriptionDurationModal",
+      "scope": "later",
+      "inScope": false,
+      "tCalls": 0,
+      "hardcodedCount": 46,
+      "coveragePct": 0,
+      "samples": [
+        "تمديد مدة",
+        "تقليل مدة",
+        "تعديل تاريخ الانتهاء",
+        "تحويل الباقة"
+      ]
+    },
+    {
+      "file": "src/components/BudgetPlanningView.tsx",
+      "screen": "BudgetPlanningView",
+      "scope": "later",
+      "inScope": false,
+      "tCalls": 0,
+      "hardcodedCount": 44,
+      "coveragePct": 0,
+      "samples": [
+        "محقق بالكامل",
+        "قريب من الهدف",
+        "متأخر عن الهدف",
+        "تمت استعادة مستهدفات الميزانية الافتراضية،"
+      ]
+    },
+    {
+      "file": "src/components/Client360UsageTab.tsx",
+      "screen": "Client360UsageTab",
+      "scope": "later",
+      "inScope": false,
+      "tCalls": 0,
+      "hardcodedCount": 44,
+      "coveragePct": 0,
+      "samples": [
+        "المستخدمون",
+        "مستخدم",
+        "الفروع",
+        "الفواتير الشهرية"
+      ]
+    },
+    {
+      "file": "src/components/OwnerInitialSetupScreen.tsx",
+      "screen": "OwnerInitialSetupScreen",
+      "scope": "later",
+      "inScope": false,
+      "tCalls": 0,
+      "hardcodedCount": 39,
+      "coveragePct": 0,
+      "samples": [
+        "محاولة إعداد حساب المالك ببريد غير موثّق",
+        "محاولة إعداد حساب المالك من حساب غير مصرح ",
+        "هذا الحساب غير مخوّل لإعداد صلاحية المالك.",
+        "تعذر تأكيد الهوية عبر Google حالياً. يرجى "
+      ]
+    },
+    {
+      "file": "src/components/OwnerQuickPermissionsDrawer.tsx",
+      "screen": "OwnerQuickPermissionsDrawer",
+      "scope": "later",
+      "inScope": false,
+      "tCalls": 0,
+      "hardcodedCount": 39,
+      "coveragePct": 0,
+      "samples": [
+        "المبيعات ونقطة البيع",
+        "المشتريات والموردون",
+        "المخزون والأصناف",
+        "الخزينة والمالية"
+      ]
+    },
+    {
+      "file": "src/components/CashFlowForecastView.tsx",
+      "screen": "CashFlowForecastView",
+      "scope": "later",
+      "inScope": false,
+      "tCalls": 0,
+      "hardcodedCount": 38,
+      "coveragePct": 0,
+      "samples": [
+        "الرصيد الافتتاحي",
+        "شيكات واردة",
+        "أقساط مستحقة",
+        "تحصيل عملاء"
+      ]
+    },
+    {
+      "file": "src/components/DashboardView.tsx",
+      "screen": "DashboardView",
+      "scope": "later",
+      "inScope": false,
+      "tCalls": 0,
+      "hardcodedCount": 38,
+      "coveragePct": 0,
+      "samples": [
+        "لوحة التحكم الشاملة",
+        "نظرة تنفيذية فورية على المبيعات، الأرباح، ",
+        "مبيعات اليوم",
+        "محجوب"
+      ]
+    },
+    {
+      "file": "src/components/BranchesView.tsx",
+      "screen": "BranchesView",
+      "scope": "later",
+      "inScope": false,
+      "tCalls": 0,
+      "hardcodedCount": 37,
+      "coveragePct": 0,
+      "samples": [
+        "المدير",
+        "فرع جديد",
+        "إدارة الفروع والتقارير المجمعة",
+        "لكل فرع مخزنه وخزينته ومستخدموه، مع تقارير"
+      ]
+    },
+    {
+      "file": "src/components/OwnerLegalTab.tsx",
+      "screen": "OwnerLegalTab",
+      "scope": "later",
+      "inScope": false,
+      "tCalls": 0,
+      "hardcodedCount": 35,
+      "coveragePct": 0,
+      "samples": [
+        "لا يمكن حفظ وثيقة قانونية فارغة.",
+        "تعديل الصياغة من لوحة المالك",
+        "صاحب التطبيق",
+        "وتحديث الصفحة العامة وإلزام العملاء بالموا"
+      ]
+    },
+    {
+      "file": "src/components/QuickTrialClientModal.tsx",
+      "screen": "QuickTrialClientModal",
+      "scope": "later",
+      "inScope": false,
+      "tCalls": 0,
+      "hardcodedCount": 32,
+      "coveragePct": 0,
+      "samples": [
+        "void;\n  onCreated: (client: SaaSClientReco",
+        "مواد بناء وأدوات",
+        "تعذر إنشاء العميل التجريبي.",
+        "تم إنشاء العميل التجريبي \"${res.client.sto"
+      ]
+    },
+    {
+      "file": "src/components/AccountStatementModal.tsx",
+      "screen": "AccountStatementModal",
+      "scope": "later",
+      "inScope": false,
+      "tCalls": 0,
+      "hardcodedCount": 27,
+      "coveragePct": 0,
+      "samples": [
+        "فاتورة شراء #${formatNumber(p.purchaseNumb",
+        "مرتجع شراء #${formatNumber(r.returnNumber)",
+        "نقدي",
+        "آجل"
+      ]
+    },
+    {
+      "file": "src/components/OwnerUserPasswordModal.tsx",
+      "screen": "OwnerUserPasswordModal",
+      "scope": "later",
+      "inScope": false,
+      "tCalls": 0,
+      "hardcodedCount": 27,
+      "coveragePct": 0,
+      "samples": [
+        "بيانات الدخول للتطبيق:\\nالبريد: ${createdS",
+        "إضافة مستخدم جديد بكلمة مرور",
+        "تعيين / تحديث كلمة مرور المالك",
+        "إضافة كلمة مرور للحساب"
+      ]
+    },
+    {
+      "file": "src/components/OwnerApprovalModal.tsx",
+      "screen": "OwnerApprovalModal",
+      "scope": "later",
+      "inScope": false,
+      "tCalls": 0,
+      "hardcodedCount": 25,
+      "coveragePct": 0,
+      "samples": [
+        "اعتماد ${targets.length} عملاء دفعة واحدة",
+        "اعتماد العميل: ${targets[0]?.storeName || ",
+        "حظر ${targets.length} عملاء",
+        "حظر العميل: ${targets[0]?.storeName || ''}"
+      ]
+    },
+    {
+      "file": "src/components/OwnerPermissionsInspector.tsx",
+      "screen": "OwnerPermissionsInspector",
+      "scope": "later",
+      "inScope": false,
+      "tCalls": 0,
+      "hardcodedCount": 23,
+      "coveragePct": 0,
+      "samples": [
+        "اختلاف في النسخة المتوافقة screenConfigs.h",
+        "المصدر الوحيد للحقيقة:",
+        "· مُرحَّل ✓",
+        "· بانتظار الترحيل"
+      ]
+    },
+    {
+      "file": "src/components/OwnerCredentialsCard.tsx",
+      "screen": "OwnerCredentialsCard",
+      "scope": "later",
+      "inScope": false,
+      "tCalls": 0,
+      "hardcodedCount": 22,
+      "coveragePct": 0,
+      "samples": [
+        "اسم المستخدم غير صالح.",
+        "تم تحديث اسم المستخدم إلى (${check.normali",
+        "تعذر تحديث اسم المستخدم.",
+        "تم تغيير كلمة المرور بنجاح، وإنهاء جميع ال"
+      ]
+    },
+    {
+      "file": "src/components/OwnerRequestAlertSettingsCard.tsx",
+      "screen": "OwnerRequestAlertSettingsCard",
+      "scope": "later",
+      "inScope": false,
+      "tCalls": 0,
+      "hardcodedCount": 21,
+      "coveragePct": 0,
+      "samples": [
+        "تم تفعيل إشعارات المتصفح لطلبات الاشتراك ا",
+        "المتصفح حظر الإشعارات. يمكنك السماح بها من",
+        "هذا المتصفح لا يدعم إشعارات النظام.",
+        "إعدادات تنبيهات طلبات الاشتراك الفورية (لل"
+      ]
+    },
+    {
+      "file": "src/components/Client360PerksTab.tsx",
+      "screen": "Client360PerksTab",
+      "scope": "later",
+      "inScope": false,
+      "tCalls": 0,
+      "hardcodedCount": 20,
+      "coveragePct": 0,
+      "samples": [
+        "تم تفعيل ميزة جديدة لحسابك: ${entry.perkLa",
+        "تعديل امتياز (${entry.perkLabel}) للعميل \"",
+        "تم تفعيل \"${entry.perkLabel}\"${notice ? ' ",
+        "تم تحديث \"${entry.perkLabel}\"."
+      ]
+    },
+    {
+      "file": "src/components/OwnerEmailVerificationScreen.tsx",
+      "screen": "OwnerEmailVerificationScreen",
+      "scope": "later",
+      "inScope": false,
+      "tCalls": 0,
+      "hardcodedCount": 20,
+      "coveragePct": 0,
+      "samples": [
+        "تم إرسال رابط التوثيق إلى بريدك الإلكتروني",
+        "تم إرسال عدة طلبات توثيق خلال فترة قصيرة. ",
+        "تعذر إرسال رابط التوثيق حالياً. تأكد من ال",
+        "تم توثيق بريدك بنجاح! جاري نقلك الآن..."
+      ]
+    },
+    {
+      "file": "src/components/ClientContractModal.tsx",
+      "screen": "ClientContractModal",
+      "scope": "later",
+      "inScope": false,
+      "tCalls": 0,
+      "hardcodedCount": 19,
+      "coveragePct": 0,
+      "samples": [
+        "إصدار القالب: v${contractDoc.currentVersio",
+        "الطرف الأول (مقدم الخدمة): ${vars.provider",
+        "التوقيع والختم:\\n\\n\\nالتاريخ: ${vars.contr",
+        "الطرف الثاني (العميل): ${vars.clientStoreN"
+      ]
+    },
+    {
+      "file": "src/components/OwnerForcedPasswordChangeModal.tsx",
+      "screen": "OwnerForcedPasswordChangeModal",
+      "scope": "later",
+      "inScope": false,
+      "tCalls": 0,
+      "hardcodedCount": 19,
+      "coveragePct": 0,
+      "samples": [
+        "يرجى إدخال كلمة المرور المبدئية الحالية لل",
+        "كلمة المرور غير مستوفية لشروط الأمان.",
+        "جلسة الدخول غير متاحة حالياً. أعد تسجيل ال",
+        "كلمة المرور المبدئية الحالية غير صحيحة."
+      ]
+    },
+    {
+      "file": "src/components/ClientSubscriptionPaymentsModal.tsx",
+      "screen": "ClientSubscriptionPaymentsModal",
+      "scope": "later",
+      "inScope": false,
+      "tCalls": 0,
+      "hardcodedCount": 16,
+      "coveragePct": 0,
+      "samples": [
+        "جاري التحقق",
+        "غير محدود",
+        "اشتراكي ومدفوعاتي",
+        "ملخص الباقة الحالية وسجل الدفعات المسددة"
+      ]
+    },
+    {
+      "file": "src/components/OwnerImpersonationBar.tsx",
+      "screen": "OwnerImpersonationBar",
+      "scope": "later",
+      "inScope": false,
+      "tCalls": 0,
+      "hardcodedCount": 13,
+      "coveragePct": 0,
+      "samples": [
+        "أنت داخل عميل:",
+        "وضع التجهيز (تعديل حقيقي)",
+        "وضع المعاينة (قراءة فقط)",
+        "تنتهي الجلسة تلقائياً بعد 30 دقيقة خمول"
+      ]
+    },
+    {
+      "file": "src/components/OwnerReauthModal.tsx",
+      "screen": "OwnerReauthModal",
+      "scope": "later",
+      "inScope": false,
+      "tCalls": 0,
+      "hardcodedCount": 12,
+      "coveragePct": 0,
+      "samples": [
+        "الجلسة غير متاحة، يرجى إعادة تسجيل الدخول.",
+        "يرجى إدخال كلمة المرور للمتابعة.",
+        "كلمة المرور غير صحيحة أو انتهت صلاحية الجل",
+        "لم يكتمل التحقق عبر Google. حاول مرة أخرى."
+      ]
+    },
+    {
+      "file": "src/config/ownerConfig.ts",
+      "screen": "ownerConfig",
+      "scope": "later",
+      "inScope": false,
+      "tCalls": 0,
+      "hardcodedCount": 8,
+      "coveragePct": 0,
+      "samples": [
+        "اسم المستخدم يجب أن يكون بين 3 و32 حرفاً و",
+        "غير مدخلة",
+        "ضعيفة",
+        "متوسطة (أكمل جميع الشروط)"
+      ]
+    },
+    {
+      "file": "src/config/appConfig.ts",
+      "screen": "appConfig",
+      "scope": "later",
+      "inScope": false,
+      "tCalls": 0,
+      "hardcodedCount": 2,
+      "coveragePct": 0,
+      "samples": [
+        "بيئة التشغيل الفعلية (Live)",
+        "بيئة التجربة (Staging)"
+      ]
+    },
+    {
+      "file": "src/components/OwnerI18nAuditTab.tsx",
+      "screen": "OwnerI18nAuditTab",
+      "scope": "later",
+      "inScope": false,
+      "tCalls": 15,
+      "hardcodedCount": 0,
+      "coveragePct": 100,
+      "samples": []
+    }
+  ]
+}
